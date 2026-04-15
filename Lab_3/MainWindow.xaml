@@ -1,0 +1,40 @@
+﻿<Window x:Class="Lab_3.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab_3"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="500">
+
+    <Canvas x:Name="MainCanvas">
+
+        <TextBlock
+            Canvas.Left="190"
+            Canvas.Top="64"
+            Width="120" Height="30"
+            Text="Що будеш робити?"/>
+
+        <Button x:Name="Btn_Learn"
+            Content="Вчитися"
+            Click="Btn_Learn_Click"
+            Canvas.Left="57"
+            Canvas.Top="146"
+            Width="100" Height="30"
+            FontSize="14"
+            Background="LightGray"
+            Panel.ZIndex="10"/>
+
+        <Button x:Name="Btn_Spc"
+            Content="Грать в Доту"
+            Click="Btn_Spc_Click"
+            Canvas.Left="200"
+            Canvas.Top="200"
+            Width="120" Height="35"
+            FontSize="14"
+            Background="LightGray"
+            Panel.ZIndex="10"
+            MouseEnter="Btn_Spc_MouseEnter"/>
+
+    </Canvas>
+</Window>
